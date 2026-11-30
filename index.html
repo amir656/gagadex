@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gagadex · Catch every word they learn</title>
+  <meta name="description" content="Gagadex is a camera-first iPhone app for logging the words your toddler learns. Catch a clip, name the word, and collect it in a numbered dex of their words. Coming soon to iPhone.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFCF3F">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Gagadex home">
+        <img src="logo.svg" alt="" width="40" height="40">
+        <span>gagadex</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#dex">The dex</a></li>
+          <li><a href="#languages">Languages</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <span class="pill pill-soon">Coming soon</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">An iPhone app for the first-words years</p>
+          <h1 id="hero-title">Catch every word they learn.</h1>
+          <p class="lede">“Nana!” “Goggy!” “Wawa!” Grab a few seconds of your kid saying it, name the word, and it joins their very own numbered dex. A sticker album of every word, in their voice.</p>
+          <div class="cta-row">
+            <button class="btn btn-primary" type="button" disabled aria-describedby="cta-note">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3" stroke-linecap="round"/></svg>
+              Coming soon to iPhone
+            </button>
+            <p class="cta-note" id="cta-note">Join the TestFlight beta: coming soon.</p>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="phone" role="img" aria-label="The Gagadex app showing Elias's dex: numbered word tiles for banana, dog, water, ball, cat and duck, plus three uncaught words with hints.">
+            <div class="phone-screen screen-dex" aria-hidden="true">
+              <div class="dex-head">
+                <p class="dex-title">Elias's Gagadex</p>
+                <div class="progress-row">
+                  <div class="progress"><span style="width: 48%"></span></div>
+                  <span class="progress-label">48 caught</span>
+                </div>
+                <div class="chips">
+                  <span class="chip chip-on">All</span>
+                  <span class="chip k-animal">Animal</span>
+                  <span class="chip k-food">Food</span>
+                  <span class="chip k-thing">Thing</span>
+                </div>
+              </div>
+              <div class="dex-grid">
+                <div class="tile k-food raised"><b>#048</b><img src="sprites/banana.svg" alt=""><span>banana</span></div>
+                <div class="tile k-animal"><b>#047</b><img src="sprites/dog.svg" alt=""><span>dog</span></div>
+                <div class="tile k-food"><b>#046</b><img src="sprites/water.svg" alt=""><span>water</span></div>
+                <div class="tile k-thing"><b>#045</b><img src="sprites/ball.svg" alt=""><span>ball</span></div>
+                <div class="tile k-animal"><b>#044</b><img src="sprites/cat.svg" alt=""><span>cat</span></div>
+                <div class="tile k-animal"><b>#043</b><img src="sprites/duck.svg" alt=""><span>duck</span></div>
+                <div class="tile tile-empty"><b>?</b><span>hint: says moo</span></div>
+                <div class="tile tile-empty"><b>?</b><span>hint: goes vroom</span></div>
+                <div class="tile tile-empty"><b>?</b><span>hint: bath time</span></div>
+              </div>
+              <div class="tabbar">
+                <span class="tab-on">Dex</span>
+                <span class="cam-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+                <span>Family</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card" aria-hidden="true">
+            <p class="float-title">New word caught!</p>
+            <div class="mini-card">
+              <div class="mini-top"><b>#048</b><span class="kind-tag k-food">FOOD</span></div>
+              <div class="mini-art k-food"><img src="sprites/banana.svg" alt=""><span class="says">“nana!”</span></div>
+              <p class="mini-word">banana</p>
+              <div class="voice-strip">
+                <span class="voice-play"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" fill="#1B1F3B"/></svg></span>
+                <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <span class="voice-time">0:02</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="video-card" aria-label="Optional video clip: a drawn toddler saying nana, recording for 3 seconds">
+            <div class="video-frame">
+              <img src="baby.svg" alt="">
+              <span class="rec"><i></i>REC 0:03</span>
+              <span class="video-says">“nana!”</span>
+            </div>
+            <figcaption>Video or just their voice: you choose.</figcaption>
+          </figure>
+          <span class="confetti c1" aria-hidden="true"></span>
+          <span class="confetti c2" aria-hidden="true"></span>
+          <span class="confetti c3" aria-hidden="true"></span>
+          <span class="confetti c4" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title" class="section-title">Catch, name, collect.</h2>
+        <p class="section-lede">Three taps between “did you hear that?” and a word saved forever.</p>
+        <ol class="steps">
+          <li class="step">
+            <div class="step-art step-art-sun" aria-hidden="true">
+              <span class="shutter"><span></span></span>
+              <span class="mode-pill">Video · Voice only</span>
+            </div>
+            <p class="step-num">1</p>
+            <h3>Catch it</h3>
+            <p>Hold the big button while you say it together. Grab a short video, or just their voice if the lighting is bath-time terrible.</p>
+          </li>
+          <li class="step">
+            <div class="step-art step-art-sky" aria-hidden="true">
+              <span class="bubble">Heard “wawa” · water?</span>
+            </div>
+            <p class="step-num">2</p>
+            <h3>Name it</h3>
+            <p>On-device speech suggests the word it heard. You pick which words they actually said. The audio never leaves your phone.</p>
+          </li>
+          <li class="step">
+            <div class="step-art step-art-mint" aria-hidden="true">
+              <span class="tile k-food small-tile"><b>#049</b><img src="sprites/water.svg" alt=""><span>water</span></span>
+            </div>
+            <p class="step-num">3</p>
+            <h3>Collect it</h3>
+            <p>The word lands in their dex with its own number and card. Every new clip of that word piles up on the same card over time.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- THE DEX & CARDS -->
+    <section class="section section-paper2" id="dex" aria-labelledby="dex-title">
+      <div class="wrap split">
+        <div class="split-copy">
+          <h2 id="dex-title" class="section-title">Every word gets a card.</h2>
+          <p class="section-lede">Like trading cards, except every one is your kid.</p>
+          <ul class="ticks">
+            <li><strong>How they say it.</strong> “Nana!” for banana, “goggy!” for dog, played back in their voice.</li>
+            <li><strong>A kid-friendly definition</strong> and a fun fact to read aloud together.</li>
+            <li><strong>All their clips over time,</strong> so you can hear “nana” turn into “banana.”</li>
+            <li><strong>Pixel-art sprites</strong> for 138 common words.</li>
+          </ul>
+        </div>
+
+        <article class="entry-card" aria-label="Example word card for banana">
+          <div class="entry-hero k-food">
+            <img src="sprites/banana.svg" alt="Pixel-art banana" width="120" height="120">
+            <span class="entry-num">#048</span>
+          </div>
+          <div class="entry-body">
+            <div class="entry-headrow">
+              <div>
+                <p class="entry-word">banana</p>
+                <p class="entry-pos">noun · buh-NAN-uh</p>
+              </div>
+              <span class="kind-tag k-food">FOOD</span>
+            </div>
+            <div class="says-card">
+              <span class="play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#1B1F3B"/></svg></span>
+              <div>
+                <p class="caps">Elias says</p>
+                <p class="says-text">“nana!”</p>
+              </div>
+            </div>
+            <dl class="stats">
+              <div><dt>first said</dt><dd>1y 7m</dd></div>
+              <div><dt>clips</dt><dd>2</dd></div>
+              <div><dt>words in dex</dt><dd>48</dd></div>
+            </dl>
+            <div class="facts">
+              <div class="fact k-animal">
+                <p class="caps">What it means</p>
+                <p>A long yellow fruit you peel before you eat.</p>
+              </div>
+              <div class="fact k-thing">
+                <p class="caps">Fun fact</p>
+                <p>Bananas grow in big bunches called hands, and each banana is called a finger.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="wrap">
+        <h3 class="wall-title">A few of the 138 sprites</h3>
+        <ul class="sprite-wall">
+        <li class="sprite-tile k-food"><img src="sprites/apple.svg" alt="" width="64" height="64"><span>apple</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/dog.svg" alt="" width="64" height="64"><span>dog</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/banana.svg" alt="" width="64" height="64"><span>banana</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/rocket.svg" alt="" width="64" height="64"><span>rocket</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/duck.svg" alt="" width="64" height="64"><span>duck</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/ball.svg" alt="" width="64" height="64"><span>ball</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/cat.svg" alt="" width="64" height="64"><span>cat</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/moon.svg" alt="" width="64" height="64"><span>moon</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/frog.svg" alt="" width="64" height="64"><span>frog</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/pizza.svg" alt="" width="64" height="64"><span>pizza</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/train.svg" alt="" width="64" height="64"><span>train</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/bee.svg" alt="" width="64" height="64"><span>bee</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/strawberry.svg" alt="" width="64" height="64"><span>strawberry</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/whale.svg" alt="" width="64" height="64"><span>whale</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/truck.svg" alt="" width="64" height="64"><span>truck</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/cookie.svg" alt="" width="64" height="64"><span>cookie</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/owl.svg" alt="" width="64" height="64"><span>owl</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/rainbow.svg" alt="" width="64" height="64"><span>rainbow</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/penguin.svg" alt="" width="64" height="64"><span>penguin</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/bus.svg" alt="" width="64" height="64"><span>bus</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/egg.svg" alt="" width="64" height="64"><span>egg</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/teddy.svg" alt="" width="64" height="64"><span>teddy</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/lion.svg" alt="" width="64" height="64"><span>lion</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/boat.svg" alt="" width="64" height="64"><span>boat</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/milk.svg" alt="" width="64" height="64"><span>milk</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/unicorn.svg" alt="" width="64" height="64"><span>unicorn</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/shoe.svg" alt="" width="64" height="64"><span>shoe</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/sun.svg" alt="" width="64" height="64"><span>sun</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/octopus.svg" alt="" width="64" height="64"><span>octopus</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/cupcake.svg" alt="" width="64" height="64"><span>cupcake</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/fox.svg" alt="" width="64" height="64"><span>fox</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/balloon.svg" alt="" width="64" height="64"><span>balloon</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/turtle.svg" alt="" width="64" height="64"><span>turtle</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/carrot.svg" alt="" width="64" height="64"><span>carrot</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/elephant.svg" alt="" width="64" height="64"><span>elephant</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/kite.svg" alt="" width="64" height="64"><span>kite</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/dinosaur.svg" alt="" width="64" height="64"><span>dinosaur</span></li>
+        <li class="sprite-tile k-food"><img src="sprites/watermelon.svg" alt="" width="64" height="64"><span>watermelon</span></li>
+        <li class="sprite-tile k-animal"><img src="sprites/ladybug.svg" alt="" width="64" height="64"><span>ladybug</span></li>
+        <li class="sprite-tile k-thing"><img src="sprites/robot.svg" alt="" width="64" height="64"><span>robot</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CAUGHT + SHARE -->
+    <section class="section section-grape" id="share" aria-labelledby="share-title">
+      <div class="wrap split split-reverse">
+        <div class="split-copy">
+          <h2 id="share-title" class="section-title on-grape">New word caught!</h2>
+          <p class="section-lede on-grape">Every catch gets a little celebration, and a card that's made for the family group chat.</p>
+          <ul class="ticks ticks-light">
+            <li><strong>Share a card as an image,</strong> or as a video with your kid's voice.</li>
+            <li><strong>Caught a bunch this week?</strong> Pick several and share them as one short reel.</li>
+            <li><strong>Cards stay private-ish:</strong> no last name, no birth date, no location, ever.</li>
+          </ul>
+        </div>
+
+        <div class="share-stack" aria-hidden="true">
+          <div class="share-card back b2">
+            <div class="mini-top"><b>#047</b><span class="kind-tag k-animal">ANIMAL</span></div>
+            <div class="mini-art k-animal"><img src="sprites/dog.svg" alt=""><span class="says">“goggy!”</span></div>
+            <p class="mini-word">dog</p>
+          </div>
+          <div class="share-card back b1">
+            <div class="mini-top"><b>#046</b><span class="kind-tag k-food">FOOD</span></div>
+            <div class="mini-art k-food"><img src="sprites/water.svg" alt=""><span class="says">“wawa!”</span></div>
+            <p class="mini-word">water</p>
+          </div>
+          <div class="share-card front">
+            <div class="mini-top"><b>#048</b><span class="kind-tag k-food">FOOD</span></div>
+            <div class="mini-art k-food"><img src="sprites/banana.svg" alt=""><span class="says">“nana!”</span></div>
+            <p class="mini-word">banana</p>
+            <p class="mini-foot"><span>Elias · 1y 7m</span><span class="wordmark">gagadex</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="section" id="languages" aria-labelledby="lang-title">
+      <div class="wrap split">
+        <div class="split-copy">
+          <h2 id="lang-title" class="section-title">500 first words. Six languages.</h2>
+          <p class="section-lede">English, Spanish, Arabic, Japanese, Chinese (Mandarin) and Farsi, for each of 500 common first words.</p>
+          <p>Raising a bilingual kid? “Nana” at home and “tano” at abuela's both land on the same banana card, with a tab for each language. One word, counted once, heard both ways.</p>
+        </div>
+
+        <div class="lang-card">
+          <div class="lang-tabs" role="tablist" aria-label="Banana in six languages">
+            <button role="tab" id="tab-en" aria-controls="lang-panel" aria-selected="true" data-lang="en">English</button>
+            <button role="tab" id="tab-es" aria-controls="lang-panel" aria-selected="false" tabindex="-1" data-lang="es">Español</button>
+            <button role="tab" id="tab-ar" aria-controls="lang-panel" aria-selected="false" tabindex="-1" data-lang="ar">العربية</button>
+            <button role="tab" id="tab-ja" aria-controls="lang-panel" aria-selected="false" tabindex="-1" data-lang="ja">日本語</button>
+            <button role="tab" id="tab-zh" aria-controls="lang-panel" aria-selected="false" tabindex="-1" data-lang="zh">中文</button>
+            <button role="tab" id="tab-fa" aria-controls="lang-panel" aria-selected="false" tabindex="-1" data-lang="fa">فارسی</button>
+          </div>
+          <div class="lang-panel" id="lang-panel" role="tabpanel" aria-labelledby="tab-en" tabindex="0">
+            <img src="sprites/banana.svg" alt="" width="88" height="88">
+            <div>
+              <p class="lang-word" lang="en" id="lang-word">banana</p>
+              <p class="lang-roman" id="lang-roman">buh-NAN-uh</p>
+              <p class="lang-says" id="lang-says">Elias says “nana!”</p>
+            </div>
+          </div>
+          <noscript>
+            <ul class="lang-fallback">
+              <li>English: banana</li><li>Español: <span lang="es">plátano</span></li><li>العربية: <span lang="ar">موز</span> (mawz)</li><li>日本語: <span lang="ja">バナナ</span> (banana)</li><li>中文: <span lang="zh">香蕉</span> (xiāngjiāo)</li><li>فارسی: <span lang="fa">موز</span> (moz)</li>
+            </ul>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAMILY & FRIENDS -->
+    <section class="section section-paper2" id="family" aria-labelledby="family-title">
+      <div class="wrap">
+        <h2 id="family-title" class="section-title">Grandma counts too.</h2>
+        <p class="section-lede">Add grandparents, aunts, cousins and friends with their names and photos. Each one becomes a word your kid can say, and the day they finally say it gets caught like any other.</p>
+        <ul class="people">
+          <li class="person">
+            <span class="avatar av-1" aria-hidden="true">R</span>
+            <p class="person-name">Grandma Rose</p>
+            <p class="person-says">“Gigi!”</p>
+          </li>
+          <li class="person">
+            <span class="avatar av-2" aria-hidden="true">S</span>
+            <p class="person-name">Uncle Sam</p>
+            <p class="person-says">“Sam-sam!”</p>
+          </li>
+          <li class="person">
+            <span class="avatar av-3" aria-hidden="true">M</span>
+            <p class="person-name">Maya from daycare</p>
+            <p class="person-says">“Mya!”</p>
+          </li>
+          <li class="person person-empty">
+            <span class="avatar av-empty" aria-hidden="true">?</span>
+            <p class="person-name">Aunt Leila</p>
+            <p class="person-says">not yet…</p>
+          </li>
+        </ul>
+        <p class="fineprint">Names above are examples. In the app you add your own people with a photo from your library.</p>
+      </div>
+    </section>
+
+    <!-- WORDS BY AGE -->
+    <section class="section" id="age" aria-labelledby="age-title">
+      <div class="wrap split">
+        <div class="split-copy">
+          <h2 id="age-title" class="section-title">Words by age.</h2>
+          <p class="section-lede">A simple chart of your kid's words over time, next to published figures from the CDC, ASHA and the AAP.</p>
+          <p>Each marker comes with its source and the exact line it's quoted from, so you can read it yourself. It's information, not a diagnosis. Every kid takes their own route, and your pediatrician is the person to ask.</p>
+        </div>
+
+        <figure class="chart-card">
+          <svg viewBox="0 0 580 270" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">Example chart: Elias's words by age</title>
+            <desc id="chart-desc">A sample line rises from 1 word at 12 months to 48 words at 19 months. Reference markers: CDC, 1 to 2 words besides mama and dada by 15 months; CDC, 3 or more words besides mama and dada by 18 months; ASHA and AAP, about 50 words around 2 years; CDC, about 50 words by 30 months.</desc>
+            <g class="grid">
+              <line x1="60" x2="550" y1="220" y2="220"/>
+              <line x1="60" x2="550" y1="153.3" y2="153.3"/>
+              <line x1="60" x2="550" y1="86.7" y2="86.7"/>
+              <line x1="60" x2="550" y1="20" y2="20"/>
+            </g>
+            <g class="axis-label">
+              <text x="50" y="224" text-anchor="end">0</text>
+              <text x="50" y="157" text-anchor="end">20</text>
+              <text x="50" y="91" text-anchor="end">40</text>
+              <text x="50" y="24" text-anchor="end">60</text>
+              <text x="60" y="246" text-anchor="middle">12 mo</text>
+              <text x="204" y="246" text-anchor="middle">18 mo</text>
+              <text x="348" y="246" text-anchor="middle">24 mo</text>
+              <text x="492" y="246" text-anchor="middle">30 mo</text>
+              <text x="305" y="266" text-anchor="middle" class="axis-title">age</text>
+            </g>
+            <polyline class="kid-line" points="60,216.7 84,213.3 108,206.7 132,196.7 156,180 180,153.3 204,116.7 228,60"/>
+            <circle class="kid-dot" cx="228" cy="60" r="7"/>
+            <g class="kid-tag">
+              <rect x="140" y="22" width="98" height="26" rx="13"/>
+              <text x="189" y="40" text-anchor="middle">Elias · 48</text>
+            </g>
+            <g class="ref">
+              <rect x="126" y="207.3" width="12" height="12" rx="2" transform="rotate(45 132 213.3)"/>
+              <rect x="198" y="204" width="12" height="12" rx="2" transform="rotate(45 204 210)"/>
+              <rect x="342" y="47.3" width="12" height="12" rx="2" transform="rotate(45 348 53.3)"/>
+              <rect x="486" y="47.3" width="12" height="12" rx="2" transform="rotate(45 492 53.3)"/>
+            </g>
+            <g class="ref-label">
+              <text x="132" y="238" text-anchor="middle">CDC</text>
+              <text x="216" y="198" text-anchor="start">CDC</text>
+              <text x="348" y="36" text-anchor="middle">ASHA · AAP</text>
+              <text x="492" y="36" text-anchor="middle">CDC</text>
+            </g>
+          </svg>
+          <figcaption>
+            <span class="legend"><span class="sw sw-kid"></span>Your kid (example data)</span>
+            <span class="legend"><span class="sw sw-ref"></span>Published figure</span>
+            <span class="fineprint">The CDC figures at 15 and 18 months count words besides “mama” and “dada.”</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="section section-mint" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <h2 id="privacy-title" class="section-title">Your kid's voice stays yours.</h2>
+        <p class="section-lede">We're parents too. Here's the whole promise.</p>
+        <ul class="promises">
+          <li class="promise">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>
+            <h3>No ads, no analytics, no tracking</h3>
+            <p>Nothing in the app watches you or sells anything about you.</p>
+          </li>
+          <li class="promise">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg>
+            <h3>No accounts</h3>
+            <p>No sign-up, no email, no password. Open it and start catching.</p>
+          </li>
+          <li class="promise">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 000-8 6 6 0 00-11.6 1.5A3.3 3.3 0 007 18z"/></svg>
+            <h3>Your iPhone, your iCloud</h3>
+            <p>Words and clips live on your phone and in your own iCloud. Share with your partner through iCloud too.</p>
+          </li>
+          <li class="promise">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>
+            <h3>Audio never leaves the phone</h3>
+            <p>Speech suggestions run on-device. No server ever hears your kid.</p>
+          </li>
+          <li class="promise">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B1F3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><path d="M4 4l16 16"/></svg>
+            <h3>Location stripped</h3>
+            <p>Location and camera details are removed from every clip and photo. The app never asks for your location.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" class="section-title">Questions parents ask.</h2>
+        <div class="faq">
+          <details>
+            <summary>When can I get it?</summary>
+            <p>Gagadex isn't on the App Store yet. A TestFlight beta is coming soon; check back here.</p>
+          </details>
+          <details>
+            <summary>Which phones does it run on?</summary>
+            <p>iPhone only, with iOS 26 or later.</p>
+          </details>
+          <details>
+            <summary>Do I need to make an account?</summary>
+            <p>No. There's no sign-up at all. Your dex is saved on your iPhone and, if you use iCloud, in your own iCloud.</p>
+          </details>
+          <details>
+            <summary>Does my kid's voice get uploaded anywhere to be transcribed?</summary>
+            <p>No. Speech suggestions run entirely on your iPhone. The app hears the clip, suggests a word, and you decide which words your kid actually said.</p>
+          </details>
+          <details>
+            <summary>My kid says it their own way. Does that count?</summary>
+            <p>Absolutely. That's the best part. You save how they say it (“goggy!”) right on the dog card, and later clips show how it changes.</p>
+          </details>
+          <details>
+            <summary>We speak two languages at home. How does that work?</summary>
+            <p>Each of the 500 words comes in English, Spanish, Arabic, Japanese, Chinese (Mandarin) and Farsi. A word said in either language lands on the same card, with a tab per language.</p>
+          </details>
+          <details>
+            <summary>Can my partner and I share one dex?</summary>
+            <p>That's the plan: sharing one dex with your partner through iCloud, so you can both catch words.</p>
+          </details>
+          <details>
+            <summary>Is “Words by age” a development test?</summary>
+            <p>No. It shows your kid's words over time next to published figures from the CDC, ASHA and AAP, with the source for each. It's information, not a diagnosis. If you have concerns, talk to your pediatrician.</p>
+          </details>
+          <details>
+            <summary>What goes on a shared card?</summary>
+            <p>The word, how your kid says it, their first name and age. Never a last name, birth date or location.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap closing-inner">
+        <div class="closing-sprites" aria-hidden="true">
+          <img src="sprites/star.svg" alt=""><img src="sprites/duck.svg" alt=""><img src="sprites/balloon.svg" alt="">
+        </div>
+        <h2 id="closing-title">Their first words only happen once.</h2>
+        <p>Gagadex is coming soon to iPhone.</p>
+        <button class="btn btn-primary" type="button" disabled>Coming soon to iPhone</button>
+        <p class="cta-note">Join the TestFlight beta: coming soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Gagadex, back to top">
+          <img src="logo.svg" alt="" width="36" height="36">
+          <span>gagadex</span>
+        </a>
+        <p>Made by a parent, for parents of very small talkers.</p>
+      </div>
+      <div class="footer-privacy">
+        <h2>Privacy, in short</h2>
+        <p>This website uses no cookies, analytics or trackers, and loads nothing from other sites. The app has no ads, analytics, tracking or accounts; your kid's words and clips stay on your iPhone and in your own iCloud.</p>
+        <p><a href="privacy.html">Full privacy policy</a></p>
+      </div>
+      <div class="footer-contact">
+        <h2>Say hi</h2>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 Gagadex. Fonts: Baloo 2 and Nunito, under the <a href="fonts/OFL-Baloo2.txt">SIL Open Font License</a> (<a href="fonts/OFL-Nunito.txt">Nunito OFL</a>).</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
